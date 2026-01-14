@@ -24,7 +24,7 @@
 
 1\. \[MySQL进阶](https://blog.csdn.net/a6543665/article/details/151867909?spm=1001.2014.3001.5501)
 
-2\. \[Redis实战-基于redis和lua脚本实现分布式锁以及Redission源码解析【万字长文】Redis实战-基于redis和lua脚本实现分布式锁以及Redission源码解析【万字长文】](https://blog.csdn.net/a6543665/article/details/148317122?spm=1001.2014.3001.5501)
+2\. \[Redis实战-基于redis和lua脚本实现分布式锁以及Redission源码解析【万字长文】](https://blog.csdn.net/a6543665/article/details/148317122?spm=1001.2014.3001.5501)
 
 3\. \[点评-使用jmeter解决生成1000个测试用户token的问题](https://blog.csdn.net/a6543665/article/details/148364615?spm=1001.2014.3001.5501)
 
